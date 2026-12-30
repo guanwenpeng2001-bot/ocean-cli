@@ -1,0 +1,5 @@
+.sdk_cache/
+bin/
+*.exe
+*.test
+*.out
